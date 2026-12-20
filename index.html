@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Casa de Pães e Bolos Estela Lima · Bragança Paulista</title>
+<meta name="description" content="Pães e bolos da Casa Estela Lima, no Jardim Sevilha. Monte o seu pedido e envie pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--g:#1f2023;--g2:#2a2b2f;--az:#2c4f94;--azc:#9db6e6;--re:#f7f3ea;--mel:#d49a3a;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Commissioner,system-ui,sans-serif;background:var(--re);color:var(--g);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"DM Serif Text",serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.w{padding:72px var(--m)}
+.rot{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--az);margin-bottom:14px}
+.esc .rot,.casa .rot{color:var(--mel)}
+.esc{background:var(--g);color:var(--re)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--mel);color:var(--g);font-weight:700;text-decoration:none;border-radius:4px;font-size:16px}
+.btn.az{background:var(--az);color:var(--re)}
+.btn.vz{background:transparent;border:1.5px solid var(--re);color:var(--re)}
+/* renda: borda recortada em arcos */
+.renda{height:22px;background:radial-gradient(circle at 50% 0,var(--cor,var(--g)) 11px,transparent 12px) 0 0/26px 22px repeat-x;margin-top:-1px}
+.renda.sobe{background:radial-gradient(circle at 50% 100%,var(--cor,var(--g)) 11px,transparent 12px) 0 0/26px 22px repeat-x;margin-bottom:-1px}
+/* topo */
+.topo{background:var(--g);color:var(--re);display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:4/3}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 52px}
+.topo .nome{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--azc);margin-bottom:18px;font-weight:600}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:20px}
+.topo h1 em{color:var(--mel);font-style:italic}
+.topo p{max-width:34em;color:#d9d6cd;margin-bottom:28px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:min(88vh,760px)}
+.topo .foto{order:2;aspect-ratio:auto}.topo .tx{display:flex;flex-direction:column;justify-content:center;padding:64px var(--m)}}
+/* faixa nota */
+.faixa{background:var(--az);color:var(--re);text-align:center;padding:26px var(--m);font-family:"DM Serif Text",serif;font-size:clamp(20px,5vw,30px)}
+.faixa b{color:var(--mel);font-weight:400}
+.faixa small{display:block;font-family:Commissioner,sans-serif;font-size:14px;letter-spacing:.06em;color:var(--azc);margin-top:4px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.dv h2,.hor h2{font-size:clamp(32px,8vw,52px);margin-bottom:12px}
+.vit .intro{max-width:36em;margin-bottom:36px;color:#4a4b50}
+.item{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:44px;background:#fff;border:1px solid #e3ddcc}
+.item .pic{aspect-ratio:4/3;background:var(--g)}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .tt{padding:24px 22px 28px}
+.item .n{font-family:"DM Serif Text",serif;color:var(--az);font-size:15px;letter-spacing:.1em;margin-bottom:6px}
+.item h3{font-size:30px;margin-bottom:10px}
+.item p{margin-bottom:18px;color:#4a4b50}
+@media(min-width:900px){.item{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch}.item:nth-child(even) .pic{order:2}.item .tt{display:flex;flex-direction:column;justify-content:center;padding:40px}.item .pic{aspect-ratio:auto;min-height:420px}}
+/* casa */
+.casa{background:var(--g);color:var(--re);padding-bottom:0}
+.casa .fr{font-family:"DM Serif Text",serif;font-size:clamp(26px,6.4vw,44px);line-height:1.2;max-width:22em;margin:18px 0 36px}
+.casa .duo{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.casa .duo .pic{aspect-ratio:4/3;overflow:hidden}.casa .duo img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.casa .duo{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.casa .fim{padding:40px 0 60px;color:#cfccc2;max-width:38em}
+/* galeria */
+.gal .mos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gal .mos .pic{aspect-ratio:1/1;overflow:hidden;background:var(--g)}
+.gal .mos .pic.l{grid-column:1/-1;aspect-ratio:16/10}
+.gal .mos img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.gal .mos{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .mos .pic.l{grid-column:span 2;aspect-ratio:auto}}
+/* depoimentos */
+.dep{background:var(--az);color:var(--re)}
+.dep .rot{color:var(--azc)}.dv .rot{color:var(--mel)}
+.dep .cards{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:28px}
+.dep blockquote{background:var(--re);color:var(--g);padding:28px 24px;border-radius:2px}
+.dep blockquote p{font-family:"DM Serif Text",serif;font-size:21px;line-height:1.35;margin-bottom:16px}
+.dep cite{font-style:normal;font-size:14px;font-weight:600;color:var(--az)}
+.dep .st{color:var(--mel);letter-spacing:.2em;margin-bottom:10px;font-size:18px}
+@media(min-width:900px){.dep .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--re)}
+.ped form{max-width:640px;margin-top:24px;background:#fff;border:1px solid #e3ddcc;padding:26px 22px}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.ped legend{font-family:"DM Serif Text",serif;font-size:22px;margin-bottom:12px;padding:0}
+.ped fieldset label{display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 8px;border:1.5px solid #cfc8b4;font-weight:500;font-size:15px;background:var(--re)}
+.ped label:has(:checked){background:var(--az);color:var(--re);border-color:var(--az)}
+.ped label:has(:focus-visible){outline:3px solid var(--mel);outline-offset:2px}
+.ped form>label{display:block;font-weight:600;margin-bottom:6px;font-size:15px}
+.ped input[type=text]{border:1.5px solid #cfc8b4;padding:0 12px;font-family:inherit;background:#fff;margin-bottom:18px;border-radius:0}
+.ped [data-msg]{background:var(--re);border-left:4px solid var(--mel);padding:14px 16px;margin-bottom:20px;font-size:15px}
+.ped .btn{width:100%}
+/* dúvidas */
+.dv{background:var(--g);color:var(--re)}
+.dv .l{max-width:760px;margin-top:24px}
+.dv details{border-top:1px solid #4a4b52}.dv details:last-child{border-bottom:1px solid #4a4b52}
+.dv summary{font-family:"DM Serif Text",serif;font-size:21px;padding:10px 0}
+.dv details p{padding:0 0 20px;color:#cfccc2;max-width:40em}
+/* horário */
+.hor .dupla{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-top:20px}
+.hor ul{list-style:none;padding:0;max-width:440px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dotted #a8a08a}
+.hor li.f{color:#8a8576}
+.hor .end{background:var(--g);color:var(--re);padding:30px 24px}
+.hor .end h3{font-size:26px;margin-bottom:10px}
+.hor .end p{margin-bottom:20px;color:#d9d6cd}
+@media(min-width:900px){.hor .dupla{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{background:var(--g);color:#bdbab0;padding:28px var(--m) 110px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;min-height:54px}
+.fixo.v{transform:none}
+@media(min-width:900px){.fixo{display:none}footer{padding-bottom:28px}}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img style="object-position:25% 70%" src="img/hero.jpg" alt="Pão trançado recheado sobre papel rendado, com espigas de trigo ao lado" width="1600" height="900" fetchpriority="high" data-abre="0"></div>
+ <div class="tx">
+  <p class="nome" data-abre="1">Casa de Pães e Bolos</p>
+  <h1 data-abre="2">Estela <em>Lima</em></h1>
+  <p data-abre="3">Pão trançado, pão de forma, bolo de furo, bolo com castanhas. Escolha o que quer, monte o pedido e mande direto no WhatsApp.</p>
+  <div class="bt" data-abre="4" data-cta-topo><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn vz" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="renda sobe" style="--cor:var(--az);background-color:var(--g)"></div>
+<div class="faixa">Nota <b>4,6</b> no Google<small>110 avaliações de clientes</small></div>
+
+<section class="w vit" id="vitrine">
+ <p class="rot">Vitrine</p>
+ <h2>O que sai do forno</h2>
+ <p class="intro">Cinco itens para escolher. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+ <article class="item" data-entra="foto"><div class="pic"><img src="img/trancado.jpg" alt="Pão trançado recheado sobre papel rendado" loading="lazy"></div><div class="tt"><p class="n">01</p><h3>Pão trançado recheado</h3><p>Trançado dourado, recheado, servido sobre papel rendado com espigas de trigo ao lado.</p><a class="btn" data-btn href="https://wa.me/5511957171117?text=Oi%2C%20Estela%20Lima%21%20Vim%20pelo%20site%20e%20quero%20pedir%20p%C3%A3o%20tran%C3%A7ado%20recheado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="item" data-entra="foto"><div class="pic"><img src="img/forma.jpg" alt="Pão de forma fatiado sobre tábua de madeira, com xícara e potinho de porcelana" loading="lazy"></div><div class="tt"><p class="n">02</p><h3>Pão de forma fatiado</h3><p>Miolo macio e casca dourada, fatiado na tábua, ao lado de um potinho de manteiga e da xícara de porcelana.</p><a class="btn" data-btn href="https://wa.me/5511957171117?text=Oi%2C%20Estela%20Lima%21%20Vim%20pelo%20site%20e%20quero%20pedir%20p%C3%A3o%20de%20forma.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="item" data-entra="foto"><div class="pic"><img src="img/furo.jpg" alt="Bolo de furo com calda branca sobre prato de porcelana azul e branca" loading="lazy"></div><div class="tt"><p class="n">03</p><h3>Bolo de furo com calda branca</h3><p>Bolo em formato de coroa, com calda branca escorrendo, servido em prato de porcelana azul e branca.</p><a class="btn" data-btn href="https://wa.me/5511957171117?text=Oi%2C%20Estela%20Lima%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bolo%20de%20furo%20com%20calda%20branca.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="item" data-entra="foto"><div class="pic"><img src="img/paes.jpg" alt="Pãezinhos redondos numa tábua redonda de madeira" loading="lazy"></div><div class="tt"><p class="n">04</p><h3>Pãezinhos redondos</h3><p>Pãezinhos de massa dourada, numa tábua redonda, com manteiga num potinho ao lado.</p><a class="btn" data-btn href="https://wa.me/5511957171117?text=Oi%2C%20Estela%20Lima%21%20Vim%20pelo%20site%20e%20quero%20pedir%20p%C3%A3ezinhos%20redondos.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="item" data-entra="foto"><div class="pic"><img src="img/castanhas.jpg" alt="Bolo com castanhas e gotas de chocolate em travessa amarela" loading="lazy"></div><div class="tt"><p class="n">05</p><h3>Bolo com castanhas</h3><p>Bolo coberto de castanhas e gotas de chocolate, numa travessa amarela sobre pano de linho.</p><a class="btn" data-btn href="https://wa.me/5511957171117?text=Oi%2C%20Estela%20Lima%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bolo%20com%20castanhas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</section>
+
+<div class="renda" style="--cor:var(--g);background-color:var(--re);transform:scaleY(-1)"></div>
+<section class="w casa" id="casa">
+ <p class="rot">A casa</p>
+ <h2>Jardim Sevilha, com portas abertas</h2>
+ <p class="fr" data-palavras>Uma casa de dois andares, placa oval na fachada e um balcão de vidro cheio de pães e bolos.</p>
+ <div class="duo">
+  <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada creme de dois andares com placa oval preta da Estela Lima" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/balcao.jpg" alt="Balcões de vidro com pães e bolos dentro da loja" loading="lazy"></div></div>
+ </div>
+ <p class="fim">Na entrada, o tapete já avisa onde você chegou. Dentro, balcões de vidro, parede em tom de creme e a vitrine à vista.</p>
+</section>
+<div class="renda sobe" style="--cor:var(--re);background-color:var(--g);transform:none"></div>
+
+<section class="w gal">
+ <p class="rot">Galeria</p>
+ <h2>De pertinho</h2>
+ <div class="mos">
+  <div class="pic l"><img src="img/fl-furo.jpg" alt="Bolo de furo com calda branca e pãezinhos em prato de porcelana" loading="lazy"></div>
+  <div class="pic"><img src="img/trancado-det.jpg" alt="Detalhe do pão trançado" loading="lazy"></div>
+  <div class="pic"><img src="img/castanhas-det.jpg" alt="Detalhe do bolo com castanhas" loading="lazy"></div>
+  <div class="pic"><img src="img/fatias.jpg" alt="Fatias de pão de forma" loading="lazy"></div>
+  <div class="pic"><img src="img/placa.jpg" alt="Placa oval da casa na fachada" loading="lazy"></div>
+  <div class="pic l"><img src="img/fl-forma.jpg" alt="Pão de forma fatiado com xícara de porcelana" loading="lazy"></div>
+  <div class="pic"><img src="img/paes-broa.jpg" alt="Pão de cobertura crocante cortado" loading="lazy"></div>
+  <div class="pic"><img src="img/tapete.jpg" alt="Tapete da entrada com o nome Estela Lima" loading="lazy"></div>
+  <div class="pic"><img src="img/furo.jpg" alt="Bolo de furo com calda branca" loading="lazy"></div>
+  <div class="pic"><img src="img/fl-castanhas.jpg" alt="Bolo com castanhas e gotas de chocolate" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="w dep">
+ <p class="rot">No Google</p>
+ <h2>Quem já passou por aqui</h2>
+ <div class="cards">
+  <blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>“Pães deliciosos e de excelente qualidade. Os brioches recheados são muito bons e também estão sempre fresquinhos, o que mais gosto é o "a moda". Os bolos também são deliciosos. O atendimento é de primeira, todos muito educados e gentis.”</p><cite>Leon G. · no Google</cite></blockquote>
+  <blockquote data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><p>“Sou cliente há muitos anos e conheço toda dedicação, variedades, higiene e qualidade dos pães saborosos. Uma equipe harmoniosa, principalmente da atendente PRISCILA, prestativa, sempre sorridente, com boa vontade, que faz a diferença nas esolhas. Parabéns ESTELA, por tudo que conquistou, com sabedoria e zelo com sua empresa.”</p><cite>Marisa R. · no Google</cite></blockquote>
+ </div>
+</section>
+
+<section class="w ped" id="pedido">
+ <p class="rot">Monte o pedido</p>
+ <h2>Marque e envie</h2>
+ <p>Escolha o que quer e a mensagem se escreve sozinha. Os valores e a disponibilidade a casa responde no WhatsApp.</p>
+ <form data-pedido="5511957171117" data-oi="Oi, Estela Lima! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="pão trançado recheado" checked>Pão trançado</label>
+   <label><input type="checkbox" value="pão de forma">Pão de forma</label>
+   <label><input type="checkbox" value="bolo de furo com calda branca">Bolo de furo</label>
+   <label><input type="checkbox" value="pãezinhos redondos">Pãezinhos</label>
+   <label><input type="checkbox" value="bolo com castanhas">Bolo com castanhas</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Estela Lima! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5511957171117" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</section>
+
+<section class="w dv">
+ <p class="rot">Dúvidas</p>
+ <h2>O que perguntam antes</h2>
+ <div class="l">
+  <details><summary>Como faço o pedido?</summary><p>Marque o que quer em "Monte o pedido" e toque em enviar. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a casa passa na conversa do WhatsApp.</p></details>
+  <details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 9h às 19h (segunda abre às 8h). Domingo fechado.</p></details>
+  <details><summary>Onde fica?</summary><p>Avenida Doutor Tancredo de Almeida Neves, 157, Jardim Sevilha, Bragança Paulista.</p></details>
+  <details><summary>Dá para encomendar com antecedência?</summary><p>Pergunte no WhatsApp.</p></details>
+ </div>
+</section>
+
+<section class="w hor">
+ <p class="rot">Horário e endereço</p>
+ <h2>Venha nos visitar</h2>
+ <div class="dupla">
+  <ul>
+   <li><span>Segunda</span><span>8h às 19h</span></li>
+   <li><span>Terça</span><span>9h às 19h</span></li>
+   <li><span>Quarta</span><span>9h às 19h</span></li>
+   <li><span>Quinta</span><span>9h às 19h</span></li>
+   <li><span>Sexta</span><span>9h às 19h</span></li>
+   <li><span>Sábado</span><span>9h às 19h</span></li>
+   <li class="f"><span>Domingo</span><span>Fechado</span></li>
+  </ul>
+  <div class="end"><h3>Estela Lima</h3><p>Av. Dr. Tancredo de Almeida Neves, 157<br>Jardim Sevilha, Bragança Paulista, SP<br>CEP 12914-160</p><a class="btn" data-btn href="https://maps.google.com/?cid=3091518815808289343" target="_blank" rel="noopener">Abrir no mapa</a></div>
+ </div>
+</section>
+<footer>Casa de Pães e Bolos Estela Lima · Bragança Paulista, SP · (11) 95717-1117</footer>
+<a class="btn fixo" data-btn href="#pedido" id="fx">Montar meu pedido</a>
+<script src="kit.js" defer></script>
+<script>addEventListener("scroll",()=>document.getElementById("fx").classList.toggle("v",scrollY>700),{passive:true})</script>
+</body></html>
